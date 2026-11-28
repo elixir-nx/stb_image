@@ -2,7 +2,7 @@ defmodule StbImage.MixProject do
   use Mix.Project
 
   @app :stb_image
-  @version "1.0.1-dev"
+  @version "1.0.1"
   @github_url "https://github.com/elixir-nx/stb_image"
 
   def project do

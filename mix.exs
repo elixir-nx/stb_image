@@ -38,8 +38,8 @@ defmodule StbImage.MixProject do
   defp deps do
     [
       # compilation
-      {:cc_precompiler, "~> 0.1"},
-      {:elixir_make, "~> 0.8"},
+      {:cc_precompiler, "~> 0.1", runtime: false},
+      {:elixir_make, "~> 0.8", runtime: false},
       # optional
       {:nx, "~> 0.4 or ~> 1.0", optional: true},
       {:kino, "~> 0.7", optional: true},
